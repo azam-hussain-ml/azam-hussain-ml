@@ -30,6 +30,18 @@ I'm an AI/ML Engineer focused on **Generative AI, Agentic AI, RAG, LLM applicati
 
 ---
 
+## 💼 Professional Experience
+
+| Organization | Role | Duration |
+|---|---|---|
+| <img src="https://img.shields.io/badge/SMARTai-Soft-EC4899?style=for-the-badge" alt="SmartAI Soft" /> **SmartAI Soft (Private) Limited** | **Python Developer** | February 2024 – Present |
+| <img src="https://img.shields.io/badge/upwork-6FDA44?style=for-the-badge&logo=upwork&logoColor=white" alt="Upwork" /> **Upwork** | **Python & AI Automation Developer (Freelance)** | April 2026 – Present |
+| <img src="https://img.shields.io/badge/FlyRank-AI-111827?style=for-the-badge" alt="FlyRank AI" /> **FlyRank AI** | **AI/ML Engineer Intern** | July 2026 – September 2026 |
+| <img src="https://img.shields.io/badge/CareerCore-2563EB?style=for-the-badge" alt="CareerCore" /> **CareerCore, Lahore** | **AI/ML Intern** | February 2026 – May 2026 |
+| <img src="https://img.shields.io/badge/Shaukat_Khanum-Hospital-DC2626?style=for-the-badge" alt="Shaukat Khanum" /> **Shaukat Khanum Memorial Cancer Hospital & Research Centre** | **Data Management Officer** | March 2018 – April 2026 |
+
+---
+
 ## 🧰 Tech Stack
 
 ### Generative AI & Agentic AI
@@ -113,13 +125,8 @@ An automated job-matching workflow that collects live job listings, parses CV da
 
 ---
 
-## 💼 Experience & Education
+## 🎓 Education
 
-- **Python Developer** — SmartAI Soft (Private) Limited
-- **Python & AI Automation Developer (Freelance)** — Upwork
-- **AI/ML Engineer Intern** — FlyRank AI
-- **AI/ML Intern** — CareerCore, Lahore
-- **Data Management Officer** — Shaukat Khanum Memorial Cancer Hospital & Research Centre
 - **MSc Computer Science** — The Superior University, Lahore
 
 ---
